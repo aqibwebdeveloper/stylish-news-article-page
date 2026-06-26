@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(to right, darkblue,white);
+}
+#main-heading{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 4em;
+    padding: 20px 280px;
+    color: darkblue;
+    text-shadow: 1px 1px 20px yellow;
+}
+.para{
+    font-size: 1.7em;
+    padding: 50px 100px;
+}
+.para::first-letter{
+    font-size: 2em;
+    color: yellow;
+    font-style: bold;
+}
+.para::first-line{
+    color: rgb(14, 48, 45);
+    font-style: italic;
+}
+#link-1{
+    padding-left: 100px;
+    color: yellow;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+span{
+    padding-left: 10px;
+    color: yellow;
+}
+#link-2{
+    padding-left: 10px;
+    color: yellow;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+#link-1:visited{
+    color: black;
+}
+#link-2:visited{
+    color: black;
+}
+#link-1:hover{
+    color: white;
+    text-decoration: underline;
+} 
+#link-2:hover{
+    color: white;
+    text-decoration: underline;
+}
+#footer-line{
+    padding-top: 140px;
+    padding-bottom: 50px;
+    text-align: center;
+    font-size: 2.2em;
+    color: darkblue;
+}
